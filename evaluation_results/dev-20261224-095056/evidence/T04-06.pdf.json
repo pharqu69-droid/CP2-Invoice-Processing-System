@@ -1,0 +1,359 @@
+{
+  "fields": {
+    "supplier": {
+      "raw": "Demo Vexel Labs 45",
+      "ocr": 0.94,
+      "proximity": 1.0,
+      "line": 1,
+      "normalized": "Demo Vexel Labs 45",
+      "confidence": 0.926,
+      "cross": 0.5,
+      "valid": 1,
+      "reason": "Pass",
+      "review": false
+    },
+    "number": {
+      "raw": "INV-52515-45",
+      "ocr": 0.89,
+      "proximity": 1.0,
+      "line": 2,
+      "normalized": "INV-52515-45",
+      "confidence": 0.906,
+      "cross": 0.5,
+      "valid": 1,
+      "reason": "Pass",
+      "review": false
+    },
+    "invoice_date": {
+      "raw": "01/09/2026",
+      "ocr": 0.95,
+      "proximity": 1.0,
+      "line": 3,
+      "normalized": "2026-09-01",
+      "confidence": 0.93,
+      "cross": 0.5,
+      "valid": 1,
+      "reason": "Pass",
+      "review": false
+    },
+    "due_date": {
+      "raw": "15/09/2026",
+      "ocr": 0.96,
+      "proximity": 1.0,
+      "line": 4,
+      "normalized": "2026-09-15",
+      "confidence": 0.934,
+      "cross": 0.5,
+      "valid": 1,
+      "reason": "Pass",
+      "review": false
+    },
+    "subtotal": {
+      "raw": "RM3,154.48",
+      "ocr": 0.76,
+      "proximity": 1.0,
+      "line": 6,
+      "normalized": "3154.48",
+      "confidence": 0.904,
+      "cross": 1.0,
+      "valid": 1,
+      "reason": "Pass",
+      "review": false
+    },
+    "tax": {
+      "raw": "RM189.27",
+      "ocr": 0.9,
+      "proximity": 1.0,
+      "line": 7,
+      "normalized": "189.27",
+      "confidence": 0.96,
+      "cross": 1.0,
+      "valid": 1,
+      "reason": "Pass",
+      "review": false
+    },
+    "total": {
+      "raw": "RM3 , 343.75",
+      "ocr": 0.4666666666666667,
+      "proximity": 1.0,
+      "line": 8,
+      "normalized": "3343.75",
+      "confidence": 0.7866666667,
+      "cross": 1.0,
+      "valid": 1,
+      "reason": "Pass",
+      "review": false
+    }
+  },
+  "lines": [
+    [
+      {
+        "text": "Supplier:",
+        "x": 122,
+        "y": 269,
+        "w": 167,
+        "h": 28,
+        "conf": 96.0
+      },
+      {
+        "text": "Demo",
+        "x": 328,
+        "y": 272,
+        "w": 76,
+        "h": 20,
+        "conf": 93.0
+      },
+      {
+        "text": "Vexel",
+        "x": 424,
+        "y": 270,
+        "w": 94,
+        "h": 22,
+        "conf": 92.0
+      },
+      {
+        "text": "Labs",
+        "x": 541,
+        "y": 270,
+        "w": 75,
+        "h": 23,
+        "conf": 95.0
+      },
+      {
+        "text": "45",
+        "x": 639,
+        "y": 270,
+        "w": 34,
+        "h": 23,
+        "conf": 96.0
+      }
+    ],
+    [
+      {
+        "text": "Invoice",
+        "x": 417,
+        "y": 435,
+        "w": 131,
+        "h": 23,
+        "conf": 96.0
+      },
+      {
+        "text": "ID:",
+        "x": 572,
+        "y": 438,
+        "w": 48,
+        "h": 20,
+        "conf": 96.0
+      },
+      {
+        "text": "INV-52515-45",
+        "x": 721,
+        "y": 436,
+        "w": 227,
+        "h": 22,
+        "conf": 89.0
+      }
+    ],
+    [
+      {
+        "text": "Date:",
+        "x": 400,
+        "y": 537,
+        "w": 93,
+        "h": 38,
+        "conf": 95.0
+      },
+      {
+        "text": "01/09/2026",
+        "x": 709,
+        "y": 543,
+        "w": 189,
+        "h": 23,
+        "conf": 95.0
+      }
+    ],
+    [
+      {
+        "text": "Pay",
+        "x": 393,
+        "y": 653,
+        "w": 57,
+        "h": 26,
+        "conf": 96.0
+      },
+      {
+        "text": "By:",
+        "x": 471,
+        "y": 653,
+        "w": 51,
+        "h": 26,
+        "conf": 96.0
+      },
+      {
+        "text": "15/09/2026",
+        "x": 699,
+        "y": 651,
+        "w": 189,
+        "h": 23,
+        "conf": 96.0
+      }
+    ],
+    [
+      {
+        "text": "DESCRIPTION",
+        "x": 125,
+        "y": 954,
+        "w": 200,
+        "h": 24,
+        "conf": 96.0
+      }
+    ],
+    [
+      {
+        "text": "Net",
+        "x": 120,
+        "y": 1151,
+        "w": 56,
+        "h": 20,
+        "conf": 96.0
+      },
+      {
+        "text": "Amount:",
+        "x": 197,
+        "y": 1151,
+        "w": 130,
+        "h": 20,
+        "conf": 95.0
+      },
+      {
+        "text": "RM3,154.48",
+        "x": 425,
+        "y": 1149,
+        "w": 191,
+        "h": 25,
+        "conf": 76.0
+      }
+    ],
+    [
+      {
+        "text": "GST:",
+        "x": 126,
+        "y": 1237,
+        "w": 71,
+        "h": 38,
+        "conf": 96.0
+      },
+      {
+        "text": "RM189.27",
+        "x": 431,
+        "y": 1243,
+        "w": 151,
+        "h": 22,
+        "conf": 90.0
+      }
+    ],
+    [
+      {
+        "text": "Total",
+        "x": 126,
+        "y": 1362,
+        "w": 94,
+        "h": 23,
+        "conf": 95.0
+      },
+      {
+        "text": "Due:",
+        "x": 243,
+        "y": 1364,
+        "w": 70,
+        "h": 21,
+        "conf": 96.0
+      },
+      {
+        "text": "RM3",
+        "x": 431,
+        "y": 1363,
+        "w": 190,
+        "h": 24,
+        "conf": 22.0
+      },
+      {
+        "text": ",",
+        "x": 491,
+        "y": 1358,
+        "w": 14,
+        "h": 37,
+        "conf": 22.0
+      },
+      {
+        "text": "343.75",
+        "x": 516,
+        "y": 1363,
+        "w": 105,
+        "h": 24,
+        "conf": 96.0
+      }
+    ],
+    [
+      {
+        "text": "SYNTHETIC",
+        "x": 124,
+        "y": 1797,
+        "w": 166,
+        "h": 25,
+        "conf": 96.0
+      },
+      {
+        "text": "SAMPLE",
+        "x": 300,
+        "y": 1797,
+        "w": 117,
+        "h": 25,
+        "conf": 89.0
+      },
+      {
+        "text": "/",
+        "x": 459,
+        "y": 1798,
+        "w": 10,
+        "h": 23,
+        "conf": 91.0
+      },
+      {
+        "text": "FOR",
+        "x": 511,
+        "y": 1797,
+        "w": 60,
+        "h": 25,
+        "conf": 85.0
+      },
+      {
+        "text": "CLASSROOM",
+        "x": 581,
+        "y": 1797,
+        "w": 346,
+        "h": 25,
+        "conf": 85.0
+      },
+      {
+        "text": "USE",
+        "x": 779,
+        "y": 1793,
+        "w": 53,
+        "h": 39,
+        "conf": 96.0
+      },
+      {
+        "text": "ONLY",
+        "x": 851,
+        "y": 1793,
+        "w": 79,
+        "h": 39,
+        "conf": 95.0
+      }
+    ]
+  ],
+  "angle": 0.0,
+  "height": 2043,
+  "width": 1600
+}

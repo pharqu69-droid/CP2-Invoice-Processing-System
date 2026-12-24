@@ -1,0 +1,10 @@
+{
+  "documents": 20,
+  "attempts": 60,
+  "failed_attempts": 0,
+  "mean_ms": 605.898205,
+  "sample_sd_ms": 305.47780060559836,
+  "sd_of_invoice_means_ms": 299.90644375030445,
+  "different_repeats": 0,
+  "scope": "Decode through routing, including failures. File reads, warm-up, SQLite and human time excluded."
+}

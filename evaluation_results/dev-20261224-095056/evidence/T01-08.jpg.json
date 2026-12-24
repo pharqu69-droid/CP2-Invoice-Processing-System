@@ -1,0 +1,427 @@
+{
+  "fields": {
+    "supplier": {
+      "raw": "Demo Nuvora Paper 17",
+      "ocr": 0.9375,
+      "proximity": 1.0,
+      "line": 2,
+      "normalized": "Demo Nuvora Paper 17",
+      "confidence": 0.925,
+      "cross": 0.5,
+      "valid": 1,
+      "reason": "Pass",
+      "review": false
+    },
+    "number": {
+      "raw": "INV-20681-17",
+      "ocr": 0.92,
+      "proximity": 1.0,
+      "line": 3,
+      "normalized": "INV-20681-17",
+      "confidence": 0.918,
+      "cross": 0.5,
+      "valid": 1,
+      "reason": "Pass",
+      "review": false
+    },
+    "invoice_date": {
+      "raw": "13 Jan 2026",
+      "ocr": 0.9533333333333333,
+      "proximity": 1.0,
+      "line": 4,
+      "normalized": "2026-01-13",
+      "confidence": 0.9313333333,
+      "cross": 0.5,
+      "valid": 1,
+      "reason": "Pass",
+      "review": false
+    },
+    "due_date": {
+      "raw": "27 Feb 2026",
+      "ocr": 0.96,
+      "proximity": 1.0,
+      "line": 5,
+      "normalized": "2026-02-27",
+      "confidence": 0.934,
+      "cross": 0.5,
+      "valid": 1,
+      "reason": "Pass",
+      "review": false
+    },
+    "subtotal": {
+      "raw": "RM3,020.38",
+      "ocr": 0.9,
+      "proximity": 1.0,
+      "line": 8,
+      "normalized": "3020.38",
+      "confidence": 0.96,
+      "cross": 1.0,
+      "valid": 1,
+      "reason": "Pass",
+      "review": false
+    },
+    "tax": {
+      "raw": "RM241.63",
+      "ocr": 0.9,
+      "proximity": 1.0,
+      "line": 9,
+      "normalized": "241.63",
+      "confidence": 0.96,
+      "cross": 1.0,
+      "valid": 1,
+      "reason": "Pass",
+      "review": false
+    },
+    "total": {
+      "raw": "RM3,262.01",
+      "ocr": 0.87,
+      "proximity": 1.0,
+      "line": 10,
+      "normalized": "3262.01",
+      "confidence": 0.948,
+      "cross": 1.0,
+      "valid": 1,
+      "reason": "Pass",
+      "review": false
+    }
+  },
+  "lines": [
+    [
+      {
+        "text": "INVOICE",
+        "x": 124,
+        "y": 90,
+        "w": 238,
+        "h": 47,
+        "conf": 96.0
+      }
+    ],
+    [
+      {
+        "text": "Supplier:",
+        "x": 136,
+        "y": 279,
+        "w": 144,
+        "h": 38,
+        "conf": 91.0
+      },
+      {
+        "text": "Demo",
+        "x": 317,
+        "y": 280,
+        "w": 98,
+        "h": 30,
+        "conf": 91.0
+      },
+      {
+        "text": "Nuvora",
+        "x": 428,
+        "y": 280,
+        "w": 118,
+        "h": 30,
+        "conf": 92.0
+      },
+      {
+        "text": "Paper",
+        "x": 560,
+        "y": 280,
+        "w": 99,
+        "h": 36,
+        "conf": 96.0
+      },
+      {
+        "text": "17",
+        "x": 672,
+        "y": 281,
+        "w": 38,
+        "h": 28,
+        "conf": 96.0
+      }
+    ],
+    [
+      {
+        "text": "Invoice",
+        "x": 137,
+        "y": 438,
+        "w": 116,
+        "h": 29,
+        "conf": 96.0
+      },
+      {
+        "text": "No:",
+        "x": 266,
+        "y": 437,
+        "w": 54,
+        "h": 30,
+        "conf": 96.0
+      },
+      {
+        "text": "INV-20681-17",
+        "x": 440,
+        "y": 437,
+        "w": 232,
+        "h": 30,
+        "conf": 92.0
+      }
+    ],
+    [
+      {
+        "text": "Invoice",
+        "x": 123,
+        "y": 528,
+        "w": 116,
+        "h": 30,
+        "conf": 96.0
+      },
+      {
+        "text": "Date:",
+        "x": 252,
+        "y": 528,
+        "w": 86,
+        "h": 29,
+        "conf": 96.0
+      },
+      {
+        "text": "13",
+        "x": 428,
+        "y": 529,
+        "w": 38,
+        "h": 29,
+        "conf": 95.0
+      },
+      {
+        "text": "Jan",
+        "x": 477,
+        "y": 528,
+        "w": 59,
+        "h": 30,
+        "conf": 95.0
+      },
+      {
+        "text": "2026",
+        "x": 549,
+        "y": 529,
+        "w": 82,
+        "h": 29,
+        "conf": 96.0
+      }
+    ],
+    [
+      {
+        "text": "Due",
+        "x": 123,
+        "y": 620,
+        "w": 66,
+        "h": 30,
+        "conf": 96.0
+      },
+      {
+        "text": "Date:",
+        "x": 202,
+        "y": 620,
+        "w": 86,
+        "h": 30,
+        "conf": 96.0
+      },
+      {
+        "text": "27",
+        "x": 425,
+        "y": 621,
+        "w": 41,
+        "h": 29,
+        "conf": 96.0
+      },
+      {
+        "text": "Feb",
+        "x": 479,
+        "y": 621,
+        "w": 62,
+        "h": 29,
+        "conf": 96.0
+      },
+      {
+        "text": "2026",
+        "x": 553,
+        "y": 621,
+        "w": 83,
+        "h": 30,
+        "conf": 96.0
+      }
+    ],
+    [
+      {
+        "text": "DESCRIPTION",
+        "x": 125,
+        "y": 952,
+        "w": 200,
+        "h": 25,
+        "conf": 96.0
+      }
+    ],
+    [
+      {
+        "text": "Office",
+        "x": 124,
+        "y": 1029,
+        "w": 76,
+        "h": 24,
+        "conf": 96.0
+      },
+      {
+        "text": "supplies",
+        "x": 209,
+        "y": 1030,
+        "w": 108,
+        "h": 28,
+        "conf": 89.0
+      },
+      {
+        "text": "/",
+        "x": 358,
+        "y": 1030,
+        "w": 9,
+        "h": 22,
+        "conf": 86.0
+      },
+      {
+        "text": "Single",
+        "x": 408,
+        "y": 1029,
+        "w": 81,
+        "h": 30,
+        "conf": 88.0
+      },
+      {
+        "text": "delivery",
+        "x": 498,
+        "y": 1030,
+        "w": 102,
+        "h": 29,
+        "conf": 96.0
+      }
+    ],
+    [
+      {
+        "text": "Subtotal:",
+        "x": 670,
+        "y": 1257,
+        "w": 145,
+        "h": 44,
+        "conf": 96.0
+      },
+      {
+        "text": "RM3,020.38",
+        "x": 975,
+        "y": 1261,
+        "w": 203,
+        "h": 34,
+        "conf": 90.0
+      }
+    ],
+    [
+      {
+        "text": "Tax:",
+        "x": 680,
+        "y": 1353,
+        "w": 71,
+        "h": 44,
+        "conf": 96.0
+      },
+      {
+        "text": "RM241.63",
+        "x": 986,
+        "y": 1358,
+        "w": 171,
+        "h": 30,
+        "conf": 90.0
+      }
+    ],
+    [
+      {
+        "text": "Grand",
+        "x": 670,
+        "y": 1482,
+        "w": 103,
+        "h": 31,
+        "conf": 96.0
+      },
+      {
+        "text": "Total:",
+        "x": 784,
+        "y": 1483,
+        "w": 92,
+        "h": 30,
+        "conf": 96.0
+      },
+      {
+        "text": "RM3,262.01",
+        "x": 975,
+        "y": 1483,
+        "w": 197,
+        "h": 34,
+        "conf": 87.0
+      }
+    ],
+    [
+      {
+        "text": "SYNTHETIC",
+        "x": 124,
+        "y": 1797,
+        "w": 165,
+        "h": 24,
+        "conf": 96.0
+      },
+      {
+        "text": "SAMPLE",
+        "x": 300,
+        "y": 1797,
+        "w": 117,
+        "h": 24,
+        "conf": 88.0
+      },
+      {
+        "text": "/",
+        "x": 459,
+        "y": 1798,
+        "w": 9,
+        "h": 22,
+        "conf": 88.0
+      },
+      {
+        "text": "FOR",
+        "x": 511,
+        "y": 1797,
+        "w": 60,
+        "h": 24,
+        "conf": 75.0
+      },
+      {
+        "text": "CLASSROOM",
+        "x": 580,
+        "y": 1797,
+        "w": 188,
+        "h": 24,
+        "conf": 75.0
+      },
+      {
+        "text": "USE",
+        "x": 779,
+        "y": 1797,
+        "w": 58,
+        "h": 24,
+        "conf": 94.0
+      },
+      {
+        "text": "ONLY",
+        "x": 846,
+        "y": 1797,
+        "w": 80,
+        "h": 24,
+        "conf": 95.0
+      }
+    ]
+  ],
+  "angle": 2.9819043071015265,
+  "height": 2043,
+  "width": 1600
+}

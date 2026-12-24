@@ -1,0 +1,411 @@
+{
+  "fields": {
+    "supplier": {
+      "raw": "Demo Paviko Paper 79",
+      "ocr": 0.9425,
+      "proximity": 1.0,
+      "line": 4,
+      "normalized": "Demo Paviko Paper 79",
+      "confidence": 0.927,
+      "cross": 0.5,
+      "valid": 1,
+      "reason": "Pass",
+      "review": false
+    },
+    "number": {
+      "raw": "INV-31366-79",
+      "ocr": 0.9,
+      "proximity": 1.0,
+      "line": 2,
+      "normalized": "INV-31366-79",
+      "confidence": 0.91,
+      "cross": 0.5,
+      "valid": 1,
+      "reason": "Pass",
+      "review": false
+    },
+    "invoice_date": {
+      "raw": "29/05/2026",
+      "ocr": 0.94,
+      "proximity": 1.0,
+      "line": 3,
+      "normalized": "2026-05-29",
+      "confidence": 0.926,
+      "cross": 0.5,
+      "valid": 1,
+      "reason": "Pass",
+      "review": false
+    },
+    "due_date": {
+      "raw": "12/06/2026",
+      "ocr": 0.96,
+      "proximity": 1.0,
+      "line": 5,
+      "normalized": "2026-06-12",
+      "confidence": 0.934,
+      "cross": 0.5,
+      "valid": 1,
+      "reason": "Pass",
+      "review": false
+    },
+    "subtotal": {
+      "raw": "RMI1,611.10",
+      "ocr": 0.44,
+      "proximity": 1.0,
+      "line": 8,
+      "normalized": "",
+      "confidence": 0.476,
+      "cross": 0.0,
+      "valid": 0,
+      "reason": "Missing or invalid format",
+      "review": true
+    },
+    "tax": {
+      "raw": "RM128.89",
+      "ocr": 0.86,
+      "proximity": 1.0,
+      "line": 9,
+      "normalized": "128.89",
+      "confidence": 0.844,
+      "cross": 0.0,
+      "valid": 1,
+      "reason": "Pass",
+      "review": false
+    },
+    "total": {
+      "raw": "RM1,739.99",
+      "ocr": 0.89,
+      "proximity": 1.0,
+      "line": 10,
+      "normalized": "1739.99",
+      "confidence": 0.856,
+      "cross": 0.0,
+      "valid": 1,
+      "reason": "Pass",
+      "review": false
+    }
+  },
+  "lines": [
+    [
+      {
+        "text": "INVOICE",
+        "x": 122,
+        "y": 91,
+        "w": 241,
+        "h": 48,
+        "conf": 95.0
+      }
+    ],
+    [
+      {
+        "text": "Invoice",
+        "x": 111,
+        "y": 272,
+        "w": 111,
+        "h": 29,
+        "conf": 93.0
+      },
+      {
+        "text": "No.:",
+        "x": 233,
+        "y": 273,
+        "w": 62,
+        "h": 28,
+        "conf": 91.0
+      },
+      {
+        "text": "INV-31366-79",
+        "x": 415,
+        "y": 272,
+        "w": 222,
+        "h": 29,
+        "conf": 90.0
+      }
+    ],
+    [
+      {
+        "text": "Issue",
+        "x": 119,
+        "y": 363,
+        "w": 75,
+        "h": 28,
+        "conf": 96.0
+      },
+      {
+        "text": "Date:",
+        "x": 206,
+        "y": 363,
+        "w": 78,
+        "h": 28,
+        "conf": 96.0
+      },
+      {
+        "text": "29/05/2026",
+        "x": 422,
+        "y": 362,
+        "w": 171,
+        "h": 29,
+        "conf": 94.0
+      }
+    ],
+    [
+      {
+        "text": "Vendor:",
+        "x": 264,
+        "y": 520,
+        "w": 120,
+        "h": 28,
+        "conf": 96.0
+      },
+      {
+        "text": "Demo",
+        "x": 420,
+        "y": 520,
+        "w": 91,
+        "h": 28,
+        "conf": 93.0
+      },
+      {
+        "text": "Paviko",
+        "x": 521,
+        "y": 519,
+        "w": 104,
+        "h": 29,
+        "conf": 92.0
+      },
+      {
+        "text": "Paper",
+        "x": 635,
+        "y": 519,
+        "w": 86,
+        "h": 37,
+        "conf": 96.0
+      },
+      {
+        "text": "79",
+        "x": 729,
+        "y": 519,
+        "w": 38,
+        "h": 28,
+        "conf": 96.0
+      }
+    ],
+    [
+      {
+        "text": "Payment",
+        "x": 127,
+        "y": 681,
+        "w": 130,
+        "h": 36,
+        "conf": 96.0
+      },
+      {
+        "text": "Due:",
+        "x": 268,
+        "y": 681,
+        "w": 70,
+        "h": 28,
+        "conf": 96.0
+      },
+      {
+        "text": "12/06/2026",
+        "x": 435,
+        "y": 681,
+        "w": 167,
+        "h": 28,
+        "conf": 96.0
+      }
+    ],
+    [
+      {
+        "text": "DESCRIPTION",
+        "x": 124,
+        "y": 953,
+        "w": 201,
+        "h": 26,
+        "conf": 95.0
+      }
+    ],
+    [
+      {
+        "text": "Office",
+        "x": 119,
+        "y": 1013,
+        "w": 85,
+        "h": 51,
+        "conf": 94.0
+      },
+      {
+        "text": "supplies",
+        "x": 216,
+        "y": 1013,
+        "w": 112,
+        "h": 51,
+        "conf": 86.0
+      },
+      {
+        "text": "/",
+        "x": 357,
+        "y": 1030,
+        "w": 11,
+        "h": 22,
+        "conf": 84.0
+      },
+      {
+        "text": "Single",
+        "x": 395,
+        "y": 1013,
+        "w": 90,
+        "h": 51,
+        "conf": 70.0
+      },
+      {
+        "text": "delivery",
+        "x": 497,
+        "y": 1013,
+        "w": 107,
+        "h": 51,
+        "conf": 96.0
+      }
+    ],
+    [
+      {
+        "text": "Net",
+        "x": 697,
+        "y": 1251,
+        "w": 53,
+        "h": 28,
+        "conf": 96.0
+      },
+      {
+        "text": "Amount:",
+        "x": 761,
+        "y": 1252,
+        "w": 130,
+        "h": 27,
+        "conf": 96.0
+      },
+      {
+        "text": "RMI1,611.10",
+        "x": 1001,
+        "y": 1250,
+        "w": 190,
+        "h": 31,
+        "conf": 44.0
+      }
+    ],
+    [
+      {
+        "text": "Sales",
+        "x": 670,
+        "y": 1326,
+        "w": 83,
+        "h": 45,
+        "conf": 96.0
+      },
+      {
+        "text": "Tax:",
+        "x": 767,
+        "y": 1326,
+        "w": 64,
+        "h": 45,
+        "conf": 96.0
+      },
+      {
+        "text": "RM128.89",
+        "x": 980,
+        "y": 1330,
+        "w": 161,
+        "h": 29,
+        "conf": 86.0
+      }
+    ],
+    [
+      {
+        "text": "Total",
+        "x": 674,
+        "y": 1455,
+        "w": 79,
+        "h": 28,
+        "conf": 96.0
+      },
+      {
+        "text": "Amount:",
+        "x": 764,
+        "y": 1456,
+        "w": 131,
+        "h": 27,
+        "conf": 96.0
+      },
+      {
+        "text": "RM1,739.99",
+        "x": 980,
+        "y": 1455,
+        "w": 189,
+        "h": 30,
+        "conf": 89.0
+      }
+    ],
+    [
+      {
+        "text": "SYNTHETIC",
+        "x": 124,
+        "y": 1796,
+        "w": 167,
+        "h": 26,
+        "conf": 96.0
+      },
+      {
+        "text": "SAMPLE",
+        "x": 300,
+        "y": 1796,
+        "w": 117,
+        "h": 26,
+        "conf": 92.0
+      },
+      {
+        "text": "/",
+        "x": 460,
+        "y": 1798,
+        "w": 10,
+        "h": 22,
+        "conf": 90.0
+      },
+      {
+        "text": "FOR",
+        "x": 511,
+        "y": 1796,
+        "w": 60,
+        "h": 25,
+        "conf": 94.0
+      },
+      {
+        "text": "CLASSROOM",
+        "x": 580,
+        "y": 1796,
+        "w": 189,
+        "h": 26,
+        "conf": 93.0
+      },
+      {
+        "text": "USE",
+        "x": 778,
+        "y": 1796,
+        "w": 59,
+        "h": 25,
+        "conf": 95.0
+      },
+      {
+        "text": "ONLY",
+        "x": 846,
+        "y": 1796,
+        "w": 81,
+        "h": 25,
+        "conf": 96.0
+      }
+    ]
+  ],
+  "angle": -1.9792912936684912,
+  "height": 2043,
+  "width": 1600
+}

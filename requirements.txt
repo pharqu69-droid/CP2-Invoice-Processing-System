@@ -1,0 +1,7 @@
+streamlit==1.69.0
+opencv-python-headless==5.1.0.95
+pytesseract==0.3.13
+pypdfium2==5.13.0
+numpy==2.3.5
+Pillow==13.0.0
+reportlab==4.4.10

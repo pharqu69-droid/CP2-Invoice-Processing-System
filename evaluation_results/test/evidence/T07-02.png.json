@@ -1,0 +1,411 @@
+{
+  "fields": {
+    "supplier": {
+      "raw": "Demo Zelvi Works 71",
+      "ocr": 0.9375,
+      "proximity": 1.0,
+      "line": 4,
+      "normalized": "Demo Zelvi Works 71",
+      "confidence": 0.925,
+      "cross": 0.5,
+      "valid": 1,
+      "reason": "Pass",
+      "review": false
+    },
+    "number": {
+      "raw": "INV-14607-71",
+      "ocr": 0.91,
+      "proximity": 1.0,
+      "line": 2,
+      "normalized": "INV-14607-71",
+      "confidence": 0.914,
+      "cross": 0.5,
+      "valid": 1,
+      "reason": "Pass",
+      "review": false
+    },
+    "invoice_date": {
+      "raw": "29/08/2026",
+      "ocr": 0.96,
+      "proximity": 1.0,
+      "line": 3,
+      "normalized": "2026-08-29",
+      "confidence": 0.934,
+      "cross": 0.5,
+      "valid": 1,
+      "reason": "Pass",
+      "review": false
+    },
+    "due_date": {
+      "raw": "12/09/2026",
+      "ocr": 0.96,
+      "proximity": 1.0,
+      "line": 5,
+      "normalized": "2026-09-12",
+      "confidence": 0.934,
+      "cross": 0.5,
+      "valid": 1,
+      "reason": "Pass",
+      "review": false
+    },
+    "subtotal": {
+      "raw": "RM2,808.69",
+      "ocr": 0.84,
+      "proximity": 1.0,
+      "line": 8,
+      "normalized": "2808.69",
+      "confidence": 0.936,
+      "cross": 1.0,
+      "valid": 1,
+      "reason": "Pass",
+      "review": false
+    },
+    "tax": {
+      "raw": "RM168.52",
+      "ocr": 0.9,
+      "proximity": 1.0,
+      "line": 9,
+      "normalized": "168.52",
+      "confidence": 0.96,
+      "cross": 1.0,
+      "valid": 1,
+      "reason": "Pass",
+      "review": false
+    },
+    "total": {
+      "raw": "RM2,977.21",
+      "ocr": 0.83,
+      "proximity": 1.0,
+      "line": 10,
+      "normalized": "2977.21",
+      "confidence": 0.932,
+      "cross": 1.0,
+      "valid": 1,
+      "reason": "Pass",
+      "review": false
+    }
+  },
+  "lines": [
+    [
+      {
+        "text": "INVOICE",
+        "x": 124,
+        "y": 90,
+        "w": 238,
+        "h": 45,
+        "conf": 96.0
+      }
+    ],
+    [
+      {
+        "text": "Invoice",
+        "x": 119,
+        "y": 272,
+        "w": 111,
+        "h": 27,
+        "conf": 93.0
+      },
+      {
+        "text": "No.:",
+        "x": 241,
+        "y": 273,
+        "w": 62,
+        "h": 26,
+        "conf": 91.0
+      },
+      {
+        "text": "INV-14607-71",
+        "x": 423,
+        "y": 272,
+        "w": 218,
+        "h": 27,
+        "conf": 91.0
+      }
+    ],
+    [
+      {
+        "text": "Issue",
+        "x": 130,
+        "y": 365,
+        "w": 75,
+        "h": 25,
+        "conf": 96.0
+      },
+      {
+        "text": "Date:",
+        "x": 216,
+        "y": 365,
+        "w": 78,
+        "h": 25,
+        "conf": 96.0
+      },
+      {
+        "text": "29/08/2026",
+        "x": 434,
+        "y": 364,
+        "w": 169,
+        "h": 27,
+        "conf": 96.0
+      }
+    ],
+    [
+      {
+        "text": "Vendor:",
+        "x": 267,
+        "y": 520,
+        "w": 119,
+        "h": 26,
+        "conf": 95.0
+      },
+      {
+        "text": "Demo",
+        "x": 422,
+        "y": 521,
+        "w": 91,
+        "h": 25,
+        "conf": 93.0
+      },
+      {
+        "text": "Zelvi",
+        "x": 523,
+        "y": 520,
+        "w": 78,
+        "h": 26,
+        "conf": 92.0
+      },
+      {
+        "text": "Works",
+        "x": 613,
+        "y": 520,
+        "w": 98,
+        "h": 26,
+        "conf": 95.0
+      },
+      {
+        "text": "71",
+        "x": 722,
+        "y": 520,
+        "w": 33,
+        "h": 26,
+        "conf": 95.0
+      }
+    ],
+    [
+      {
+        "text": "Payment",
+        "x": 132,
+        "y": 682,
+        "w": 131,
+        "h": 33,
+        "conf": 96.0
+      },
+      {
+        "text": "Due:",
+        "x": 273,
+        "y": 682,
+        "w": 70,
+        "h": 26,
+        "conf": 96.0
+      },
+      {
+        "text": "12/09/2026",
+        "x": 440,
+        "y": 681,
+        "w": 166,
+        "h": 27,
+        "conf": 96.0
+      }
+    ],
+    [
+      {
+        "text": "DESCRIPTION",
+        "x": 125,
+        "y": 955,
+        "w": 199,
+        "h": 23,
+        "conf": 96.0
+      }
+    ],
+    [
+      {
+        "text": "Office",
+        "x": 124,
+        "y": 1030,
+        "w": 75,
+        "h": 22,
+        "conf": 95.0
+      },
+      {
+        "text": "supplies",
+        "x": 210,
+        "y": 1030,
+        "w": 107,
+        "h": 28,
+        "conf": 87.0
+      },
+      {
+        "text": "/",
+        "x": 358,
+        "y": 1030,
+        "w": 10,
+        "h": 22,
+        "conf": 87.0
+      },
+      {
+        "text": "Single",
+        "x": 409,
+        "y": 1030,
+        "w": 80,
+        "h": 28,
+        "conf": 83.0
+      },
+      {
+        "text": "delivery",
+        "x": 499,
+        "y": 1030,
+        "w": 101,
+        "h": 28,
+        "conf": 96.0
+      }
+    ],
+    [
+      {
+        "text": "Net",
+        "x": 681,
+        "y": 1252,
+        "w": 53,
+        "h": 26,
+        "conf": 96.0
+      },
+      {
+        "text": "Amount:",
+        "x": 745,
+        "y": 1252,
+        "w": 130,
+        "h": 26,
+        "conf": 96.0
+      },
+      {
+        "text": "RM2,808.69",
+        "x": 985,
+        "y": 1252,
+        "w": 188,
+        "h": 31,
+        "conf": 84.0
+      }
+    ],
+    [
+      {
+        "text": "Sales",
+        "x": 681,
+        "y": 1333,
+        "w": 77,
+        "h": 26,
+        "conf": 96.0
+      },
+      {
+        "text": "Tax:",
+        "x": 769,
+        "y": 1334,
+        "w": 66,
+        "h": 25,
+        "conf": 96.0
+      },
+      {
+        "text": "RM168.52",
+        "x": 985,
+        "y": 1333,
+        "w": 160,
+        "h": 26,
+        "conf": 90.0
+      }
+    ],
+    [
+      {
+        "text": "Total",
+        "x": 683,
+        "y": 1456,
+        "w": 78,
+        "h": 26,
+        "conf": 96.0
+      },
+      {
+        "text": "Amount:",
+        "x": 772,
+        "y": 1456,
+        "w": 130,
+        "h": 26,
+        "conf": 96.0
+      },
+      {
+        "text": "RM2,977.21",
+        "x": 987,
+        "y": 1456,
+        "w": 186,
+        "h": 30,
+        "conf": 83.0
+      }
+    ],
+    [
+      {
+        "text": "SYNTHETIC",
+        "x": 125,
+        "y": 1799,
+        "w": 165,
+        "h": 22,
+        "conf": 96.0
+      },
+      {
+        "text": "SAMPLE",
+        "x": 301,
+        "y": 1799,
+        "w": 116,
+        "h": 22,
+        "conf": 81.0
+      },
+      {
+        "text": "/",
+        "x": 460,
+        "y": 1799,
+        "w": 10,
+        "h": 22,
+        "conf": 81.0
+      },
+      {
+        "text": "FOR",
+        "x": 512,
+        "y": 1799,
+        "w": 59,
+        "h": 22,
+        "conf": 36.0
+      },
+      {
+        "text": "CLASSROOM",
+        "x": 582,
+        "y": 1799,
+        "w": 186,
+        "h": 22,
+        "conf": 36.0
+      },
+      {
+        "text": "USE",
+        "x": 780,
+        "y": 1799,
+        "w": 57,
+        "h": 22,
+        "conf": 96.0
+      },
+      {
+        "text": "ONLY",
+        "x": 848,
+        "y": 1799,
+        "w": 78,
+        "h": 22,
+        "conf": 96.0
+      }
+    ]
+  ],
+  "angle": 0.0,
+  "height": 2044,
+  "width": 1600
+}

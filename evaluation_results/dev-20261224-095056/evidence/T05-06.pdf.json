@@ -1,0 +1,353 @@
+{
+  "fields": {
+    "supplier": {
+      "raw": "Demo Zelvi Works 55",
+      "ocr": 0.9275,
+      "proximity": 1.0,
+      "line": 4,
+      "normalized": "Demo Zelvi Works 55",
+      "confidence": 0.921,
+      "cross": 0.5,
+      "valid": 1,
+      "reason": "Pass",
+      "review": false
+    },
+    "number": {
+      "raw": "INV-64123-55",
+      "ocr": 0.91,
+      "proximity": 1.0,
+      "line": 3,
+      "normalized": "INV-64123-55",
+      "confidence": 0.914,
+      "cross": 0.5,
+      "valid": 1,
+      "reason": "Pass",
+      "review": false
+    },
+    "invoice_date": {
+      "raw": "30/01/2026",
+      "ocr": 0.96,
+      "proximity": 1.0,
+      "line": 2,
+      "normalized": "2026-01-30",
+      "confidence": 0.934,
+      "cross": 0.5,
+      "valid": 1,
+      "reason": "Pass",
+      "review": false
+    },
+    "due_date": {
+      "raw": "16/03/2026",
+      "ocr": 0.96,
+      "proximity": 1.0,
+      "line": 5,
+      "normalized": "2026-03-16",
+      "confidence": 0.934,
+      "cross": 0.5,
+      "valid": 1,
+      "reason": "Pass",
+      "review": false
+    },
+    "subtotal": {
+      "raw": "RM1,334.74",
+      "ocr": 0.9,
+      "proximity": 1.0,
+      "line": 7,
+      "normalized": "1334.74",
+      "confidence": 0.96,
+      "cross": 1.0,
+      "valid": 1,
+      "reason": "Pass",
+      "review": false
+    },
+    "tax": {
+      "raw": "RM80.08",
+      "ocr": 0.19,
+      "proximity": 1.0,
+      "line": 8,
+      "normalized": "80.08",
+      "confidence": 0.676,
+      "cross": 1.0,
+      "valid": 1,
+      "reason": "Below 70%",
+      "review": true
+    },
+    "total": {
+      "raw": "RM1,414.82",
+      "ocr": 0.53,
+      "proximity": 1.0,
+      "line": 9,
+      "normalized": "1414.82",
+      "confidence": 0.812,
+      "cross": 1.0,
+      "valid": 1,
+      "reason": "Pass",
+      "review": false
+    }
+  },
+  "lines": [
+    [
+      {
+        "text": "INVOICE",
+        "x": 123,
+        "y": 90,
+        "w": 239,
+        "h": 47,
+        "conf": 96.0
+      }
+    ],
+    [
+      {
+        "text": "Invoice",
+        "x": 639,
+        "y": 239,
+        "w": 110,
+        "h": 27,
+        "conf": 96.0
+      },
+      {
+        "text": "Date:",
+        "x": 761,
+        "y": 239,
+        "w": 77,
+        "h": 27,
+        "conf": 96.0
+      },
+      {
+        "text": "30/01/2026",
+        "x": 942,
+        "y": 239,
+        "w": 171,
+        "h": 28,
+        "conf": 96.0
+      }
+    ],
+    [
+      {
+        "text": "Invoice",
+        "x": 636,
+        "y": 329,
+        "w": 111,
+        "h": 28,
+        "conf": 95.0
+      },
+      {
+        "text": "Number:",
+        "x": 757,
+        "y": 329,
+        "w": 131,
+        "h": 28,
+        "conf": 92.0
+      },
+      {
+        "text": "INV-64123-55",
+        "x": 940,
+        "y": 329,
+        "w": 220,
+        "h": 28,
+        "conf": 91.0
+      }
+    ],
+    [
+      {
+        "text": "Seller:",
+        "x": 110,
+        "y": 449,
+        "w": 96,
+        "h": 28,
+        "conf": 95.0
+      },
+      {
+        "text": "Demo",
+        "x": 242,
+        "y": 449,
+        "w": 91,
+        "h": 28,
+        "conf": 90.0
+      },
+      {
+        "text": "Zelvi",
+        "x": 342,
+        "y": 449,
+        "w": 78,
+        "h": 28,
+        "conf": 90.0
+      },
+      {
+        "text": "Works",
+        "x": 431,
+        "y": 449,
+        "w": 100,
+        "h": 27,
+        "conf": 95.0
+      },
+      {
+        "text": "55",
+        "x": 542,
+        "y": 449,
+        "w": 34,
+        "h": 28,
+        "conf": 96.0
+      }
+    ],
+    [
+      {
+        "text": "Due",
+        "x": 654,
+        "y": 578,
+        "w": 61,
+        "h": 28,
+        "conf": 96.0
+      },
+      {
+        "text": "Date:",
+        "x": 726,
+        "y": 578,
+        "w": 78,
+        "h": 28,
+        "conf": 95.0
+      },
+      {
+        "text": "16/03/2026",
+        "x": 963,
+        "y": 578,
+        "w": 166,
+        "h": 28,
+        "conf": 96.0
+      }
+    ],
+    [
+      {
+        "text": "DESCRIPTION",
+        "x": 125,
+        "y": 954,
+        "w": 200,
+        "h": 24,
+        "conf": 96.0
+      }
+    ],
+    [
+      {
+        "text": "Sub-total:",
+        "x": 258,
+        "y": 1274,
+        "w": 146,
+        "h": 41,
+        "conf": 95.0
+      },
+      {
+        "text": "RM1,334.74",
+        "x": 563,
+        "y": 1278,
+        "w": 188,
+        "h": 30,
+        "conf": 90.0
+      }
+    ],
+    [
+      {
+        "text": "Tax:",
+        "x": 263,
+        "y": 1394,
+        "w": 67,
+        "h": 41,
+        "conf": 96.0
+      },
+      {
+        "text": "RM80.08",
+        "x": 568,
+        "y": 1398,
+        "w": 141,
+        "h": 27,
+        "conf": 19.0
+      }
+    ],
+    [
+      {
+        "text": "Grand",
+        "x": 252,
+        "y": 1519,
+        "w": 94,
+        "h": 28,
+        "conf": 96.0
+      },
+      {
+        "text": "Total:",
+        "x": 355,
+        "y": 1519,
+        "w": 89,
+        "h": 28,
+        "conf": 96.0
+      },
+      {
+        "text": "RM1,414.82",
+        "x": 557,
+        "y": 1519,
+        "w": 189,
+        "h": 30,
+        "conf": 53.0
+      }
+    ],
+    [
+      {
+        "text": "SYNTHETIC",
+        "x": 124,
+        "y": 1797,
+        "w": 166,
+        "h": 25,
+        "conf": 96.0
+      },
+      {
+        "text": "SAMPLE",
+        "x": 300,
+        "y": 1797,
+        "w": 117,
+        "h": 25,
+        "conf": 92.0
+      },
+      {
+        "text": "/",
+        "x": 459,
+        "y": 1798,
+        "w": 10,
+        "h": 23,
+        "conf": 91.0
+      },
+      {
+        "text": "FOR",
+        "x": 511,
+        "y": 1797,
+        "w": 60,
+        "h": 25,
+        "conf": 80.0
+      },
+      {
+        "text": "CLASSROOM",
+        "x": 581,
+        "y": 1797,
+        "w": 188,
+        "h": 25,
+        "conf": 80.0
+      },
+      {
+        "text": "USE",
+        "x": 779,
+        "y": 1797,
+        "w": 57,
+        "h": 25,
+        "conf": 96.0
+      },
+      {
+        "text": "ONLY",
+        "x": 847,
+        "y": 1797,
+        "w": 80,
+        "h": 25,
+        "conf": 96.0
+      }
+    ]
+  ],
+  "angle": 0.0,
+  "height": 2043,
+  "width": 1600
+}

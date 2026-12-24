@@ -1,0 +1,20 @@
+{
+  "OS": "Windows-11-10.0.26300-SP0",
+  "CPU": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "Python": "3.12.10",
+  "SQLite": "3.49.1",
+  "Tesseract": "5.5.6.20261219",
+  "languages": [
+    "eng",
+    "osd"
+  ],
+  "packages": {
+    "streamlit": "1.69.0",
+    "opencv-python-headless": "5.1.0.95",
+    "pytesseract": "0.3.13",
+    "pypdfium2": "5.13.0",
+    "numpy": "2.3.5",
+    "Pillow": "13.0.0",
+    "reportlab": "4.4.10"
+  }
+}
